@@ -5,7 +5,7 @@ package contract
 import (
 	"strings"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 契约状态取值；目录状态与「实际路由已上线」严格分离。

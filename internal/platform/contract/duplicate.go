@@ -6,7 +6,7 @@ import (
 	"errors"
 	"io"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // rejectDuplicateKeys 逐层扫描 JSON 对象，拒绝重复键而不宽松接纳最后一个取值。

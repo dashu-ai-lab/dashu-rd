@@ -5,7 +5,7 @@ package dbconn
 import (
 	"database/sql"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 连接池分档；容量与 SLA 仍按真实压测确认，不提前承诺生产数值。

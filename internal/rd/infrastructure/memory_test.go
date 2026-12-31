@@ -3,8 +3,8 @@ package infrastructure
 import (
 	"testing"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // 研发库仓储只保存稳定引用，按作用域隔离且不与项目库共享事务。

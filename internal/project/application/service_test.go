@@ -5,11 +5,11 @@ import (
 	"sync"
 	"testing"
 
-	"dashu-rd/internal/integration"
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/integration"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 var scope = contract.Scope{Tenant: "tenant-1", Environment: "env-1", Actor: "actor-1"}

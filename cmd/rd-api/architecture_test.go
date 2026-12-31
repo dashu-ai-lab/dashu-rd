@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-rd/internal/infrastructure/dbconn"
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/infrastructure/dbconn"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 五类架构红线反例必须按预期失败：反向依赖、自调用 HTTP、驱动进领域、
@@ -19,17 +19,20 @@ func TestArchitectureRedLines(t *testing.T) {
 		banned []string
 	}{
 		{"项目域不导入研发域仓储或应用层", "internal/project", []string{
-			"dashu-rd/internal/rd/infrastructure", "dashu-rd/internal/rd/application"}},
+			"github.com/dashu-ai-lab/dashu-rd/internal/rd/infrastructure",
+			"github.com/dashu-ai-lab/dashu-rd/internal/rd/application"}},
 		{"研发域不导入项目域仓储或传输层", "internal/rd", []string{
-			"dashu-rd/internal/project/infrastructure", "dashu-rd/internal/transport"}},
+			"github.com/dashu-ai-lab/dashu-rd/internal/project/infrastructure",
+			"github.com/dashu-ai-lab/dashu-rd/internal/transport"}},
 		{"项目领域不导入数据库驱动或传输层", "internal/project/domain", []string{
-			"database/sql", "net/http", "dashu-rd/internal/transport"}},
+			"database/sql", "net/http", "github.com/dashu-ai-lab/dashu-rd/internal/transport"}},
 		{"研发领域不导入数据库驱动或传输层", "internal/rd/domain", []string{
-			"database/sql", "net/http", "dashu-rd/internal/transport"}},
+			"database/sql", "net/http", "github.com/dashu-ai-lab/dashu-rd/internal/transport"}},
 		{"研发域传输不得环回调用自身 HTTP", "internal/rd", []string{
 			"http.Get(", "http.Post(", "http.Client{", "ListenAndServe"}},
 		{"公共契约不承载业务域事实", "internal/platform/contract", []string{
-			"dashu-rd/internal/project/domain", "dashu-rd/internal/rd/domain"}},
+			"github.com/dashu-ai-lab/dashu-rd/internal/project/domain",
+			"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"}},
 		{"两库仓储不建跨库 JOIN 或外键", "internal/project/infrastructure", []string{
 			"rd_collaboration.", " JOIN ", "REFERENCES rd_collaboration"}},
 		{"研发仓储不建跨库 JOIN 或外键", "internal/rd/infrastructure", []string{

@@ -3,7 +3,7 @@ package dbconn
 import (
 	"testing"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 唯一 SQL 入口路径与两库角色围栏，不隐式注册第三方驱动。

@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 成功状态码具名常量；失败状态一律由 specconst.StatusOf 从登记码映射。

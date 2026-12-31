@@ -3,7 +3,7 @@ package contract
 import (
 	"sync"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 持久命令状态；RECONCILING 不得当作未执行或已清理。

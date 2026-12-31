@@ -1,9 +1,9 @@
 package application
 
 import (
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // ProjectFact 是研发域通过应用端口在线读回的当前项目事实，不含需求正文。

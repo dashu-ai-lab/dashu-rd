@@ -4,9 +4,9 @@ import (
 	"sync"
 	"time"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // 命令类别与 project_operation.kind 对齐，不按 12 项目录扩表。

@@ -3,10 +3,10 @@ package application_test
 import (
 	"testing"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	rdapp "dashu-rd/internal/rd/application"
-	rddomain "dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	rdapp "github.com/dashu-ai-lab/dashu-rd/internal/rd/application"
+	rddomain "github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 type traceContext struct {

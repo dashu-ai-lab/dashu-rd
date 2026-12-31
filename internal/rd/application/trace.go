@@ -3,9 +3,9 @@ package application
 import (
 	"sort"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // TraceInput 是获准权威服务登记的追溯关系，来源从可信认证取得。

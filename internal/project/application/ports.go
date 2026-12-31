@@ -5,8 +5,8 @@ package application
 import (
 	"time"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // Repository 是项目管理域唯一持久化端口，由独立库适配器实现。

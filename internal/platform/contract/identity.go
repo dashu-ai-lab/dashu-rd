@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"strings"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 可信身份适配注入的头名称；正式环境由 mTLS 网关与 Identity 受众适配器提供。

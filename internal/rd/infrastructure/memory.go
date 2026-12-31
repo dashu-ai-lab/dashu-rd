@@ -5,8 +5,8 @@ package infrastructure
 import (
 	"sync"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // Store 是 rd_collaboration 单库端口的内存适配，与项目库无共享写角色。

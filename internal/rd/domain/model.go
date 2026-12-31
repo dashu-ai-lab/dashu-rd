@@ -2,7 +2,7 @@
 // 不导入传输、数据库或项目管理域仓储，不持有项目/需求正文与源码索引。
 package domain
 
-import "dashu-rd/internal/platform/contract"
+import "github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
 
 // 绑定与关系引用状态，与 rd_collaboration 库的 CHECK 约束一致。
 const (

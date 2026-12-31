@@ -3,7 +3,7 @@ package contract
 import (
 	"testing"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 type memoryOperations struct {

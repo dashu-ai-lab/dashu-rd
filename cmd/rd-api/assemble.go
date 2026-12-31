@@ -4,14 +4,14 @@ import (
 	"database/sql"
 	"net/http"
 
-	"dashu-rd/internal/infrastructure/dbconn"
-	"dashu-rd/internal/integration"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	projectstore "dashu-rd/internal/project/infrastructure"
-	rdapp "dashu-rd/internal/rd/application"
-	rdstore "dashu-rd/internal/rd/infrastructure"
-	"dashu-rd/internal/transport"
+	"github.com/dashu-ai-lab/dashu-rd/internal/infrastructure/dbconn"
+	"github.com/dashu-ai-lab/dashu-rd/internal/integration"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	projectstore "github.com/dashu-ai-lab/dashu-rd/internal/project/infrastructure"
+	rdapp "github.com/dashu-ai-lab/dashu-rd/internal/rd/application"
+	rdstore "github.com/dashu-ai-lab/dashu-rd/internal/rd/infrastructure"
+	"github.com/dashu-ai-lab/dashu-rd/internal/transport"
 )
 
 // External 是生产装配必需注入的真实权威适配；缺项失败关闭、不回落演示适配器。

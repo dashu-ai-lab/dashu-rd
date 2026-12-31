@@ -3,11 +3,11 @@ package application_test
 import (
 	"testing"
 
-	"dashu-rd/internal/integration"
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/integration"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // 七态条件写、换版、持久意图、验收提交与关闭条件。

@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 func codeOf(err error) int {

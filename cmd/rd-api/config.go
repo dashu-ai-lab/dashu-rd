@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 运行模式；production 不回落内存夹具或静态开发身份。

@@ -4,9 +4,9 @@ import (
 	"strings"
 	"sync"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // 命令类别与 rd_operation.kind 对齐，不按目录或线规扩表。

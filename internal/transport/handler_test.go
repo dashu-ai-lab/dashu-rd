@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-rd/internal/integration"
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/integration"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 func trustedHeaders(operation string) map[string]string {

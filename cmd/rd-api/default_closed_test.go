@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
 )
 
 const repoRoot = "../.."

@@ -3,9 +3,9 @@ package application
 import (
 	"sort"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // ContentScope 按当前项目范围、评审分派与内容权威交集过滤敏感内容。

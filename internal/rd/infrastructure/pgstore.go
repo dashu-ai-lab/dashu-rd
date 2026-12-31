@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"strings"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // PGStore 是 rd_collaboration 单库的真实仓储；只引用评审稿的 5 张表。

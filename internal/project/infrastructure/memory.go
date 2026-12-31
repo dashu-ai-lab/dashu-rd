@@ -5,8 +5,8 @@ package infrastructure
 import (
 	"sync"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // Store 是 project_management 单库端口的内存适配，所有键都带可信作用域。

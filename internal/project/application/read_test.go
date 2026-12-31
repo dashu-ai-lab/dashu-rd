@@ -3,11 +3,11 @@ package application_test
 import (
 	"testing"
 
-	"dashu-rd/internal/integration"
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/integration"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // 详情、搜索、列表摘要、计数、通知、导出与模型上下文逐项过滤，失败关闭。

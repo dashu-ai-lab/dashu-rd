@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"os"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // main 只做 Load／Validate／assemble 三段启动，不写业务事实、不注册候选路由。

@@ -5,14 +5,14 @@ package integration
 import (
 	"time"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	projectstore "dashu-rd/internal/project/infrastructure"
-	rdapp "dashu-rd/internal/rd/application"
-	rddomain "dashu-rd/internal/rd/domain"
-	rdstore "dashu-rd/internal/rd/infrastructure"
-	"dashu-rd/internal/transport"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	projectstore "github.com/dashu-ai-lab/dashu-rd/internal/project/infrastructure"
+	rdapp "github.com/dashu-ai-lab/dashu-rd/internal/rd/application"
+	rddomain "github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
+	rdstore "github.com/dashu-ai-lab/dashu-rd/internal/rd/infrastructure"
+	"github.com/dashu-ai-lab/dashu-rd/internal/transport"
 )
 
 // Failures 是可控故障注入开关，用于覆盖依赖不可用与缺项边界。

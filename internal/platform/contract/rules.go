@@ -11,7 +11,7 @@ import (
 	"sort"
 	"strings"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 公共上限与格式常量，取自项目空间附件 §1 与领域公共约定。

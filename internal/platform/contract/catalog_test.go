@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
 )
 
 // 12 项目录按方法与路径绑定唯一业务域，项目空间 8 项、研发协作域 4 项。

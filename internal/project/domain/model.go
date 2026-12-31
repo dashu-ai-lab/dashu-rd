@@ -5,7 +5,7 @@ package domain
 import (
 	"strconv"
 
-	"dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
 )
 
 // 名册角色与项目生命周期；唯一 OWNER 由聚合修订条件写保证。

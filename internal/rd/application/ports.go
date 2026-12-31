@@ -3,8 +3,8 @@
 package application
 
 import (
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/rd/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/rd/domain"
 )
 
 // Fact 是项目域权威 API 在线回读的当前事实，研发域只消费不改写。

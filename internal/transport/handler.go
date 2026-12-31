@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"strings"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	projectapp "dashu-rd/internal/project/application"
-	rdapp "dashu-rd/internal/rd/application"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	projectapp "github.com/dashu-ai-lab/dashu-rd/internal/project/application"
+	rdapp "github.com/dashu-ai-lab/dashu-rd/internal/rd/application"
 )
 
 // Ports 由组合根注入：两域应用端口与各自独立启用门禁。

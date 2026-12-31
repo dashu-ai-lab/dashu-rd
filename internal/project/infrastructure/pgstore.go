@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"strings"
 
-	"dashu-rd/internal/platform/contract"
-	"dashu-rd/internal/platform/specconst"
-	"dashu-rd/internal/project/domain"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/contract"
+	"github.com/dashu-ai-lab/dashu-rd/internal/platform/specconst"
+	"github.com/dashu-ai-lab/dashu-rd/internal/project/domain"
 )
 
 // PGStore 是 project_management 单库的真实仓储；SQL 只引用评审稿的 5 张表。
