@@ -5,7 +5,7 @@ package specconst
 // 【职责与权威边界】
 // 本包只作公共带码错误设施，不写业务表、不判业务权限、不承载两域领域权威，也不决定目录是否注册。
 // 05 平台统一错误码规范与公共约定只规定对外承载形态，用户 2026-12-30 裁决把内部包形态落到这里。
-// dashu-artifact、dashu-knowledge、dashu-control-plane、dashu-metering 的同名包是惯例依据，但各仓为独立 Go module。
+// dashu-artifact、dashu-knowledge、dashu-control-panel、dashu-metering 的同名包是惯例依据，但各仓为独立 Go module。
 // internal 不可跨 module import，因此这里不引用任何外部仓的错误类型，也不引入第二套编号体系。
 // 传输层只调用 CodeOf 与 StatusOf 取码映射，从文案猜码、散落码字面量与裸 errors.New 跨层上抛都被禁止。
 
